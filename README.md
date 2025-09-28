@@ -1,55 +1,87 @@
-# 👋 Merhaba, ben Osman Çağrı Genç | Hello, I'm Osman Çağrı Genç
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+</div>
 
-**Frontend Takım Lideri • Yazılım Mühendisi • 8+ Yıl Deneyim**  
-**Frontend Team Lead • Software Engineer • 8+ Years of Experience**
+###
 
----
+<div align="center">
+  <a href="https://www.linkedin.com/in/osmcgrgenc" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+  <a href="https://www.youtube.com/@Codifya" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
+  </a>
+  <a href="https://bsky.app/profile/osmcgrgenc.bsky.social" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Bluesky&logo=bluesky&label=&color=0285FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="bluesky logo"  />
+  </a>
+</div>
 
-## 🇹🇷 Hakkımda (About Me in Turkish)
+###
 
-Merhaba! Ben Osman. 8 yılı aşkın süredir yazılım geliştiriyorum.  
-Ağırlıklı olarak **React**, **Next.js**, **TypeScript**, **Node.js** ve **Go** teknolojileriyle çalışıyorum.  
-Şu anda [**Enoca**](https://www.enoca.com)'da **Frontend Takım Lideri** olarak görev alıyorum.
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=osmcgrgenc.osmcgrgenc&"  />
+</div>
 
-Kod kalitesine, ekip gelişimine ve performans odaklı uygulamalar geliştirmeye büyük önem veririm.  
-Ayrıca **Codifya** markası altında yazılım danışmanlığı ve açık kaynak projeler üretmeye devam ediyorum.
+###
 
-- 🔭 Aktif Projem: [Codifya Finance](https://github.com/osmcgrgenc/codifya-finance)
-- ✍️ Paylaşımlar: [Bluesky Profilim](https://bsky.app/profile/osmcgrgenc.bsky.social)
-- 📬 İletişim: osmcgrgenc@gmail.com
+<h1 align="center">Hey there 👋 / Merhaba 👋</h1>
 
----
+###
 
-## 🇬🇧 About Me (English Version)
+<h3 align="left">👨‍💻 About Me / Hakkımda</h3>
 
-Hi! I'm Osman, a passionate software engineer with over 8 years of experience.  
-I mostly work with **React**, **Next.js**, **TypeScript**, **Node.js**, and **Go**.  
-Currently, I'm working as a **Frontend Team Lead** at [**Enoca**](https://www.enoca.com).
+###
 
-I care deeply about clean code, team growth, and performance-focused architecture.  
-I'm also building open-source projects and consulting under the **Codifya** brand.
+<p align="left">
+🇬🇧 I’m <b>Osman Çağrı Genç</b>, a Frontend Team Leader & Software Engineer with 8+ years of experience.  
+I specialize in <b>React, React Native, Angular, and SAP Spartacus</b>, building scalable e-commerce, booking, and SaaS platforms.  
+Currently working at <b>Enoca</b>, leading frontend and mobile teams while also mentoring developers.  
 
-- 🔭 Active Project: [Codifya Finance](https://github.com/osmcgrgenc/codifya-finance)
-- ✍️ Sharing ideas on: [My Bluesky](https://bsky.app/profile/osmcgrgenc.bsky.social)
-- 📬 Reach me: osmcgrgenc@gmail.com
-
----
-
-## 🚀 Teknolojiler / Tech Stack
-
-`JavaScript` · `TypeScript` · `React` · `Next.js` · `Node.js` · `Go` · `TailwindCSS` · `Prisma` · `PostgreSQL` · `Docker`
-
----
-
-## 📌 Öne Çıkan Projeler / Featured Projects
-
-| Proje | Açıklama |
-|-------|----------|
-| [Codifya Finance](https://github.com/osmcgrgenc/codifya-finance) | Kişisel finans yönetim sistemi / Personal finance tracker |
-| [Codifya Store](https://github.com/osmcgrgenc/codifya-store) | E-ticaret şablonu / Modern e-commerce template |
-| [Frontend Utils](https://github.com/osmcgrgenc/frontend-utils) | Reusable bileşen ve yardımcı fonksiyonlar / Reusable components & utilities |
+- 🔭 Focused on: Scalable SaaS & E-Commerce solutions  
+- 📚 Learning: DDD, Microservices, and Cloud-native architectures  
+- ⚡ Fun fact: I enjoy mentoring, creating developer content, and building side projects like <i>BerberBul</i> & <i>Lifinize</i>  
 
 ---
 
-> “Yazılım sadece kod değildir; ekip, ürün ve vizyon işidir.”  
-> "Software is not just code; it's team, product, and vision."
+🇹🇷 Ben <b>Osman Çağrı Genç</b>, 8+ yıllık deneyime sahip bir Frontend Takım Lideri & Yazılım Mühendisiyim.  
+<b>React, React Native, Angular ve SAP Spartacus</b> teknolojilerinde uzmanım, ölçeklenebilir e-ticaret, rezervasyon ve SaaS platformları geliştiriyorum.  
+Şu anda <b>Enoca</b>’da frontend ve mobil ekiplerini yönetiyor, aynı zamanda geliştiricilere mentorluk yapıyorum.  
+
+- 🔭 Odaklandığım alanlar: Ölçeklenebilir SaaS & E-Ticaret çözümleri  
+- 📚 Öğrendiklerim: DDD, Mikroservisler, Cloud-native mimariler  
+- ⚡ İlginç not: Mentorluk yapmayı, yazılım içerikleri üretmeyi ve <i>BerberBul</i>, <i>Lifinize</i> gibi yan projeler geliştirmeyi seviyorum  
+</p>
+
+###
+
+<h3 align="left">🛠 Languages & Tools / Diller & Araçlar</h3>
+
+###
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" alt="react logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angular logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="40" alt="docker logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+</div>
+
+###
+
+<h3 align="left">🔥 My Stats / İstatistiklerim</h3>
+
+###
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=osmcgrgenc&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
