@@ -1,87 +1,83 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+
+# Osman Çağrı Genç
+
+**Senior Software Engineer · Engineering Lead · Product Builder**
+
+Building scalable software, AI-powered engineering workflows and business automation platforms.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osmcgrgenc)
+[![Codifya](https://img.shields.io/badge/Codifya-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Codifya)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Codifya)
+[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat-square&logo=bluesky&logoColor=white)](https://bsky.app/profile/osmcgrgenc.bsky.social)
+
+Türkiye · 8+ years of software engineering experience
+
 </div>
 
-###
+## About me
+
+I'm a senior software engineer with a frontend and mobile engineering background, currently working at **Enoca**. My experience spans enterprise commerce, scalable web applications, mobile platforms and technical team leadership.
+
+Beyond application development, I focus on system design, performance, developer productivity and turning complex business requirements into maintainable software products. Through Codifya, I explore product development, SaaS and AI-driven automation.
+
+## Engineering focus
+
+| Domain | Focus |
+| :--- | :--- |
+| Software architecture | Modular systems, API design, scalability, clean architecture |
+| Web & mobile | React, Next.js, Angular, React Native, SAP Spartacus |
+| AI engineering | Multi-agent orchestration, LLM workflows, MCP, agent skills, automated reviews |
+| Enterprise software | E-commerce, ERP integrations, business workflows and reporting |
+| Product engineering | SaaS, rapid prototyping, validation and delivery |
+| Engineering operations | CI/CD, Docker, self-hosted infrastructure, quality gates and observability |
+
+## Technology stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| Frontend & mobile | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| Backend & data | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| Infrastructure | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| AI tooling | Claude Code · OpenAI Codex · Cursor · Antigravity · MCP |
+| Enterprise | SAP Commerce Cloud · Spartacus · Odoo integrations |
+
+## Selected public repositories
+
+| Project | Area |
+| :--- | :--- |
+| [Codifya ERP](https://github.com/osmcgrgenc/Codifya-ERP) | Enterprise resource planning |
+| [Codifya Personal Finance](https://github.com/osmcgrgenc/Codifya-Personal-Finance) | Financial software |
+| [Next Commerce](https://github.com/osmcgrgenc/next-commerce) | E-commerce development |
+| [Spring Boot Multitenancy](https://github.com/osmcgrgenc/Spring-Boot-Multitenancy) | Multi-tenant backend architecture |
+| [Frontend Rules](https://github.com/osmcgrgenc/Frontend-Rules) | Frontend engineering practices |
+| [Excel Generator Service](https://github.com/osmcgrgenc/excel-generator-service) | Reporting and spreadsheet automation |
+| [Time Tracker](https://github.com/osmcgrgenc/Time-Tracker) | Productivity tooling |
+| [MacOptimizer](https://github.com/Codifya/MacOptimizer) | macOS utilities |
+
+## Current direction
+
+- Designing AI-assisted software delivery pipelines with specialized agents, human approval gates and verifiable outputs.
+- Building business software across finance, commerce, logistics and operational automation.
+- Exploring reusable developer tools, scalable SaaS architectures and product-led engineering.
+- Improving technical quality through code review, testing, performance analysis and automation.
+
+## Engineering principles
+
+> Keep architecture as simple as possible, make decisions measurable, automate repetitive work, and build software around real business outcomes.
+
+## GitHub activity
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/osmcgrgenc" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.youtube.com/@Codifya" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  </a>
-  <a href="https://bsky.app/profile/osmcgrgenc.bsky.social" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Bluesky&logo=bluesky&label=&color=0285FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="bluesky logo"  />
+  <a href="https://github.com/osmcgrgenc?tab=overview">
+    <img src="https://streak-stats.demolab.com?user=osmcgrgenc&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
   </a>
 </div>
-
-###
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=osmcgrgenc.osmcgrgenc&"  />
-</div>
 
-###
+[Explore my repositories](https://github.com/osmcgrgenc?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/osmcgrgenc)
 
-<h1 align="center">Hey there 👋 / Merhaba 👋</h1>
+<sub>Last updated: December 2026</sub>
 
-###
-
-<h3 align="left">👨‍💻 About Me / Hakkımda</h3>
-
-###
-
-<p align="left">
-🇬🇧 I’m <b>Osman Çağrı Genç</b>, a Frontend Team Leader & Software Engineer with 8+ years of experience.  
-I specialize in <b>React, React Native, Angular, and SAP Spartacus</b>, building scalable e-commerce, booking, and SaaS platforms.  
-Currently working at <b>Enoca</b>, leading frontend and mobile teams while also mentoring developers.  
-
-- 🔭 Focused on: Scalable SaaS & E-Commerce solutions  
-- 📚 Learning: DDD, Microservices, and Cloud-native architectures  
-- ⚡ Fun fact: I enjoy mentoring, creating developer content, and building side projects like <i>BerberBul</i> & <i>Lifinize</i>  
-
----
-
-🇹🇷 Ben <b>Osman Çağrı Genç</b>, 8+ yıllık deneyime sahip bir Frontend Takım Lideri & Yazılım Mühendisiyim.  
-<b>React, React Native, Angular ve SAP Spartacus</b> teknolojilerinde uzmanım, ölçeklenebilir e-ticaret, rezervasyon ve SaaS platformları geliştiriyorum.  
-Şu anda <b>Enoca</b>’da frontend ve mobil ekiplerini yönetiyor, aynı zamanda geliştiricilere mentorluk yapıyorum.  
-
-- 🔭 Odaklandığım alanlar: Ölçeklenebilir SaaS & E-Ticaret çözümleri  
-- 📚 Öğrendiklerim: DDD, Mikroservisler, Cloud-native mimariler  
-- ⚡ İlginç not: Mentorluk yapmayı, yazılım içerikleri üretmeyi ve <i>BerberBul</i>, <i>Lifinize</i> gibi yan projeler geliştirmeyi seviyorum  
-</p>
-
-###
-
-<h3 align="left">🛠 Languages & Tools / Diller & Araçlar</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angular logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥 My Stats / İstatistiklerim</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=osmcgrgenc&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
